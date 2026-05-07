@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-06T19:50:34 IST" name="Default suite" finished-at="2026-05-06T19:51:03 IST" duration-ms="29525">
+    <groups>
+    </groups>
+    <test started-at="2026-05-06T19:50:34 IST" name="Default test" finished-at="2026-05-06T19:51:03 IST" duration-ms="29525">
+      <class name="com.TelecomAPIProject.ContactListApp">
+        <test-method signature="TC01_Post_AddNewUser()[pri:1, instance:com.TelecomAPIProject.ContactListApp@7b2bbc3]" started-at="2026-05-06T19:50:34 IST" name="TC01_Post_AddNewUser" finished-at="2026-05-06T19:50:38 IST" duration-ms="4499" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC01_Post_AddNewUser -->
+        <test-method signature="TC02_Get_GetUserProfile()[pri:2, instance:com.TelecomAPIProject.ContactListApp@7b2bbc3]" started-at="2026-05-06T19:50:38 IST" name="TC02_Get_GetUserProfile" finished-at="2026-05-06T19:50:41 IST" duration-ms="3367" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC02_Get_GetUserProfile -->
+        <test-method signature="TC03_Patch_UpdateUser()[pri:3, instance:com.TelecomAPIProject.ContactListApp@7b2bbc3]" started-at="2026-05-06T19:50:41 IST" name="TC03_Patch_UpdateUser" finished-at="2026-05-06T19:50:45 IST" duration-ms="3181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC03_Patch_UpdateUser -->
+        <test-method signature="TC04_Post_LoginUser()[pri:4, instance:com.TelecomAPIProject.ContactListApp@7b2bbc3]" started-at="2026-05-06T19:50:45 IST" name="TC04_Post_LoginUser" finished-at="2026-05-06T19:50:47 IST" duration-ms="2373" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC04_Post_LoginUser -->
+        <test-method signature="TC05_Post_AddContact()[pri:5, instance:com.TelecomAPIProject.ContactListApp@7b2bbc3]" started-at="2026-05-06T19:50:47 IST" name="TC05_Post_AddContact" finished-at="2026-05-06T19:50:50 IST" duration-ms="2660" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC05_Post_AddContact -->
+        <test-method signature="TC06_Get_GetContactList()[pri:6, instance:com.TelecomAPIProject.ContactListApp@7b2bbc3]" started-at="2026-05-06T19:50:50 IST" name="TC06_Get_GetContactList" finished-at="2026-05-06T19:50:52 IST" duration-ms="2520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC06_Get_GetContactList -->
+        <test-method signature="TC07_Get_GetContact()[pri:7, instance:com.TelecomAPIProject.ContactListApp@7b2bbc3]" started-at="2026-05-06T19:50:52 IST" name="TC07_Get_GetContact" finished-at="2026-05-06T19:50:55 IST" duration-ms="2668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC07_Get_GetContact -->
+        <test-method signature="TC08_Put_UpdateContact()[pri:8, instance:com.TelecomAPIProject.ContactListApp@7b2bbc3]" started-at="2026-05-06T19:50:55 IST" name="TC08_Put_UpdateContact" finished-at="2026-05-06T19:50:57 IST" duration-ms="2277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC08_Put_UpdateContact -->
+        <test-method signature="TC09_Patch_UpdateContact()[pri:9, instance:com.TelecomAPIProject.ContactListApp@7b2bbc3]" started-at="2026-05-06T19:50:57 IST" name="TC09_Patch_UpdateContact" finished-at="2026-05-06T19:51:00 IST" duration-ms="2340" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC09_Patch_UpdateContact -->
+        <test-method signature="TC10_LogoutUser()[pri:10, instance:com.TelecomAPIProject.ContactListApp@7b2bbc3]" started-at="2026-05-06T19:51:00 IST" name="TC10_LogoutUser" finished-at="2026-05-06T19:51:03 IST" duration-ms="3565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC10_LogoutUser -->
+      </class> <!-- com.TelecomAPIProject.ContactListApp -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
